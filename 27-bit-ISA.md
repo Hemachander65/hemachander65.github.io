@@ -1,7 +1,7 @@
 ---
 layout: post
 author: Hemachander Rubeshkumar
-tags: [portfolio, completed, embedded systems, computer architecture, verilog, fpga, rtl]
+tags: [portfolio, in-progress, embedded systems, computer architecture, verilog, fpga, rtl]
 permalink: /27-bit-arch/
 title: 27-bit Computer Architecture
 ---

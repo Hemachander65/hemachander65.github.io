@@ -1,7 +1,7 @@
 ---
 layout: post
 author: Hemachander Rubeshkumar
-tags: [portfolio, WIP, wind-energy, comet-wind, power-systems, embedded-systems, control-systems]
+tags: [portfolio, in-progress, wind-energy, comet-wind, power-systems, embedded-systems, control-systems]
 permalink: /wind-rtos/
 title: Turbine-Side FreeRTOS Controller
 ---

@@ -13,10 +13,12 @@ project_entries:
   - title: Simulink Wind Turbine Model
     url: turbine-simulink
     desc: Simulink Power Electronics model of power generation for optimized competition wind turbine control algorithms
+    highlight: WIP
 
   - title: 27-bit Processor Design
     url: 27-bit-arch
     desc: Complete 27-bit architecture design for a MIPS-style processor, RTL-verified in Verilog using EDA Playground
+    highlight: WIP
 
   - title: Axial Flux Generator
     url: axial-flux-motor
@@ -26,7 +28,8 @@ project_entries:
   - title: Turbine-Side FreeRTOS Controller
     url: wind-rtos
     desc: Working Turbine-Side state machine handling, with deep sleep, GPIO-interrupt waking, as well as accurate RPM gray code handling and control system implementation
-
+    highlight: WIP
+    
   #- title: FIRST Robotics
   #  url: first-robotics
   #  desc: A documentation of my work for FTC 11341 and FRC 6171, involving robot characterization with deadwheel odometry, computer vision, PID control, and electromechanical design 

@@ -1,7 +1,7 @@
 ---
 layout: post
 author: Hemachander Rubeshkumar
-tags: [portfolio, in-progress, simulink, wind-energy, power electronics]
+tags: [portfolio, completed, simulink, wind-energy, comet-wind, power-systems, control-systems]
 permalink: /turbine-simulink/
 title: CWC Turbine Simulink
 ---

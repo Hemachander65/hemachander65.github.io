@@ -8,30 +8,28 @@ navbar_entries:
 project_entries:
   - title: Dactyl Manuform
     url: dactyl-manuform
-    desc: A fully custom keyboard from scratch; handwired, ergonomic, and complete with custom QMK firmware
+    desc: Fully custom keyboard from scratch; handwired, ergonomic, and complete with custom QMK firmware
 
   - title: Simulink Wind Turbine Model
     url: turbine-simulink
-    desc: A simulink model of power generation of a model wind turbine
+    desc: Simulink Power Electronics model of power generation for optimized competition wind turbine control algorithms
 
   - title: 27-bit Processor Design
     url: 27-bit-arch
-    desc: A complete 27-bit architecture design for a MIPS-style processor, simulated in Verilog
-    highlight: WIP
+    desc: Complete 27-bit architecture design for a MIPS-style processor, RTL-verified in Verilog using EDA Playground
 
   - title: Axial Flux Generator
     url: axial-flux-motor
-    desc: This page is not complete yet
-    highlight: WIP
+    desc: A custom, coreless axial flux generator motor utilizing a pcb stator for optimal power generation
+    highlight: Under-Wraps
 
-  #- title: Project 5
-  #  url: overview-post
-  #  desc: Moonwalk also has horizontal list (used in header and footer)
-  #  highlight: WIP
+  - title: Turbine-Side FreeRTOS Controller
+    url: wind-rtos
+    desc: Working Turbine-Side state machine handling, with deep sleep, GPIO-interrupt waking, as well as accurate RPM gray code handling and control system implementation
 
-  #- title: Project 6
-  #  url: overview-post
-  #  desc: It also has a scalable vertical list (in case you need it)
+  #- title: FIRST Robotics
+  #  url: first-robotics
+  #  desc: A documentation of my work for FTC 11341 and FRC 6171, involving robot characterization with deadwheel odometry, computer vision, PID control, and electromechanical design 
 
 #old_project_entries:
 

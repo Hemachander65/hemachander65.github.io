@@ -1,7 +1,7 @@
 ---
 layout: post
 author: Hemachander Rubeshkumar
-tags: [portfolio, completed, dactyl-manuform]
+tags: [portfolio, completed, dactyl-manuform, embedded-systems]
 permalink: /dactyl-manuform/
 title: Dactyl Manuform
 ---
